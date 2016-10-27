@@ -28,6 +28,6 @@
 <Required technology for implementation>
  java swing(UI), Thread, Socket Programming
 <Roles of each member>
- attached image
+ attached in "<>code" page
 <Timeline>
- attached image
+ attached in "<>code" page
