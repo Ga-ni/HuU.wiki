@@ -1,0 +1,31 @@
+<Proposal>
+한다혜, 유가은, 한다혜
+Title : 극복을 위하여
+<Member information >
+   유수화 
+      학번: 201533654
+      Email: usuhwa2@gmail.com
+   유가은
+      학번 : 20143118
+      Email: yge3075@namver.com
+   한다혜
+      학번 : 201533676
+      Email : handahye2@naver.com
+<Main goal & Brief description>
+ 1.결정장애 극복
+  :결정장애로 밥 시간마다 음식을 정하지 못하는 사람들에게 음식을 추천해준다.
+ 2.혼밥러(혼자 밥먹는 사람)극복
+  :혼자 밥 먹는 사람들이 외롭게 혼자 먹지 않도록 혼자 밥 먹는 사람들을 모아 채팅방을 만듦
+<Contents in details>
+ 1. 사용자에게 음식의 종류에따른 체크박스를 줌으로써 체크박스로 음식의 종류를 선택하도록한다.
+ 2. 위에서 고른 음식의 종류에서 추천순, 거리순, 가격순의 프라이어티를 선택하면 그에 알맞는 음식을 추천한다. 
+ 3. 추천하는 음식은 선택된 범주에서 랜덤하게 골라진다.
+ 4. 가격의 제한선을 설정할 수 있도록 하여, 사용자가 원하는 가격 선 안에서만 음식을 추천한다.
+ 5. 추천된 음식과함께 그 음식을 먹을 수 있는 식당의 장소, 가격, 위치, 전화번호 등의 정보를 상세하게 기술한다.
+ 6. 혼밥러(혼자 밥을 먹는 사람)버튼을 클릭하면, 비슷한 선호도를 가진 다른 혼밥러와의 랜덤채팅창을 만들어서 다른 사람과 함께 밥을 먹               을수 있도록 한다.
+<Required technology for implementation>
+ java swing(UI), Thread, Socket Programming
+<Roles of each member>
+ attached image
+<Timeline>
+ attached image
