@@ -41,10 +41,9 @@
 
 
 
-
- <For 혼밥러 chatting-room>
+ -For 혼밥러 chatting-room-
  혼밥러 already chooses the type of food and click the "혼밥러 button“. 혼밥러 can enter a random chatting-room. 
-Because people eat what they want to eat, a random chat room is created depending on the type of food that selected by 혼밥러. 
+ Because people eat what they want to eat, a random chat room is created depending on the type of food that selected by 혼밥러. 
 
  Matching people with a random chat room : A person with a minimum of one preference will create a random chat room. If a person newly enter, looking at the preferences of prepreviously created random chatting room and adding the new user to the random chatting room that is most compatible with the preference of new user. If you have multiple chat rooms that are matched, It will be matched to the first created chat room.
 
