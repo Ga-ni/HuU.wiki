@@ -27,8 +27,8 @@
 
 <Contens in details of details>
  -About how to recommend food-
-User determines the type of food, priority and price, then press the “start button” to get recommendation for appropriate food.
-Food, type of food, restaurant information is already stored in file or database. As this time, store information restaurants around the neighborhood based on “Gachon IT University”.
+ User determines the type of food, priority and price, then press the “start button” to get recommendation for appropriate food.
+ Food, type of food, restaurant information is already stored in file or database. As this time, store information restaurants around the neighborhood based on “Gachon IT University”.
 
  How to choose food randomly : When you press the Start button, the type of food that the user chooses is stored in the array. Random function is select the index and choose the type of food that has this index. The way to choose food is also the same. Food stored in the type of selected food is stored in the array and is chosen using random functions. Selected food and type of food are recommended for the user.
 
