@@ -18,40 +18,39 @@
  2.Overcome eating alone
   :Make chatting room to help the people who eat alone
 <Contents in details>
-1.User can choose the type of food through check box.
-2. If user select the priority of price, distance, rating, recommend , this program will recommend the right food.
-3. The recommended food is chosen randomly in selected category. 
-4. It is possible to set a limit line of the price, so that the food is recommended only within the price range that the user wants.
-5. Describe in detail the address, price, distance, and telephone number of the restaurant which sell the recommended food.
-6. If user click the 혼밥러 button, sever makes random chatting room with other 혼밥러 having similar preference. So 혼밥러s can eat meal with other people.
+ 1.User can choose the type of food through check box.
+ 2. If user select the priority of price, distance, rating, recommend , this program will recommend the right food.
+ 3. The recommended food is chosen randomly in selected category. 
+ 4. It is possible to set a limit line of the price, so that the food is recommended only within the price range that the user wants.
+ 5. Describe in detail the address, price, distance, and telephone number of the restaurant which sell the recommended food.
+ 6. If user click the 혼밥러 button, sever makes random chatting room with other 혼밥러 having similar preference. So 혼밥러s can eat meal with other people.
 
 <Contens in details of details>
-
--About how to recommend food-
+ -About how to recommend food-
 User determines the type of food, priority and price, then press the “start button” to get recommendation for appropriate food.
 Food, type of food, restaurant information is already stored in file or database. As this time, store information restaurants around the neighborhood based on “Gachon IT University”.
 
-How to choose food randomly : When you press the Start button, the type of food that the user chooses is stored in the array. Random function is select the index and choose the type of food that has this index. The way to choose food is also the same. Food stored in the type of selected food is stored in the array and is chosen using random functions. Selected food and type of food are recommended for the user.
+ How to choose food randomly : When you press the Start button, the type of food that the user chooses is stored in the array. Random function is select the index and choose the type of food that has this index. The way to choose food is also the same. Food stored in the type of selected food is stored in the array and is chosen using random functions. Selected food and type of food are recommended for the user.
 
-How to apply priority : If a user doesn’t choose the priority, each selected food types (or food) will enter the array in same number(ratio). However, if a user chooses the priority, each selected food types (or food) will enter the array in different number(ratio) depending on the priority. 
+ How to apply priority : If a user doesn’t choose the priority, each selected food types (or food) will enter the array in same number(ratio). However, if a user chooses the priority, each selected food types (or food) will enter the array in different number(ratio) depending on the priority. 
 
-For example, Assume that we have an array with a total of 90 indexes. If a user selects 한식, 중식, 분식 and priority with distance, calculate the average distance according to each type of food. Distance is based on Gachon IT University. Assume that the average distance is 50 minutes for 한식, 45 minutes for 중식 and 20 minutes for 분식.
+ For example, Assume that we have an array with a total of 90 indexes. If a user selects 한식, 중식, 분식 and priority with distance, calculate the average distance according to each type of food. Distance is based on Gachon IT University. Assume that the average distance is 50 minutes for 한식, 45 minutes for 중식 and 20 minutes for 분식.
  As a user chooses the priority with distance, In the array of 90 spaces, 50 space is stored 분식, 30 space is stored 중식 and 10 space is stored 한식. Then, using random function, select the number of a random number between 0 and 89, and select the type of food that has the index of that number. Use the priority to select food in the same way. The selected food will be recommended to the user.
 
-When food is selected, the restaurant information of the food will be printed together.
+ When food is selected, the restaurant information of the food will be printed together.
 
 
 
 
-(For 혼밥러 chatting-room)
-혼밥러 already chooses the type of food and click the "혼밥러 button“. 혼밥러 can enter a random chatting-room. 
+ <For 혼밥러 chatting-room>
+ 혼밥러 already chooses the type of food and click the "혼밥러 button“. 혼밥러 can enter a random chatting-room. 
 Because people eat what they want to eat, a random chat room is created depending on the type of food that selected by 혼밥러. 
 
-Matching people with a random chat room : A person with a minimum of one preference will create a random chat room. If a person newly enter, looking at the preferences of prepreviously created random chatting room and adding the new user to the random chatting room that is most compatible with the preference of new user. If you have multiple chat rooms that are matched, It will be matched to the first created chat room.
+ Matching people with a random chat room : A person with a minimum of one preference will create a random chat room. If a person newly enter, looking at the preferences of prepreviously created random chatting room and adding the new user to the random chatting room that is most compatible with the preference of new user. If you have multiple chat rooms that are matched, It will be matched to the first created chat room.
 
-Also, Maximum number of people in each chatting room is five. Because if there are too many people in the chatting room, it can be difficult to set promises because it is so crowded. Thus, five people in a chat room will no longer receive another person and a new user will enter another chatting room.
+ Also, Maximum number of people in each chatting room is five. Because if there are too many people in the chatting room, it can be difficult to set promises because it is so crowded. Thus, five people in a chat room will no longer receive another person and a new user will enter another chatting room.
 
-Exit button: If you want to exit the chatting room, you can exit the chatting room by pressing the "Exit button". And if user don’t like the peole in the chatting room(or there is no person who can eat together), user can go out. And by pressing the "혼밥러 button" again, user can enter a new random cahtting room.
+ Exit button: If you want to exit the chatting room, you can exit the chatting room by pressing the "Exit button". And if user don’t like the peole in the chatting room(or there is no person who can eat together), user can go out. And by pressing the "혼밥러 button" again, user can enter a new random cahtting room.
 
 
 <Required technology for implementation>
